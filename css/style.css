@@ -1,23 +1,27 @@
 /* ============================================
    DESIGN TOKENS
+   Palette inspired by Tottenham Hotspur's kit history:
+   navy + white as the anchors, a range of greys standing
+   in for a colored accent instead of a single bright color.
    Edit these to change the whole site's palette.
    ============================================ */
 :root {
-  --navy: #16233f;
-  --navy-light: #253b63;
-  --charcoal: #202225;
-  --heather: #8b8d94;
-  --heather-light: #c3c5cb;
+  --navy: #10203f;
+  --navy-light: #24406e;
+  --charcoal: #1c1d20;
+  --grey-900: #2b2d31;
+  --grey-700: #55585f;
+  --grey-500: #83868d;
+  --grey-300: #c4c6cb;
+  --grey-100: #eef0f2;
   --white: #ffffff;
-  --accent: #b9872e;
-  --accent-light: #d8ad5f;
 
   --bg: #fafafa;
-  --bg-alt: #eef0f3;
+  --bg-alt: var(--grey-100);
   --text: var(--charcoal);
-  --text-secondary: #6c6f76;
+  --text-secondary: var(--grey-500);
   --border: #dcdee2;
-  --accent-current: var(--accent);
+  --accent-current: var(--navy);
 
   --font-head: 'Space Grotesk', 'Segoe UI', sans-serif;
   --font-body: 'Inter', 'Segoe UI', sans-serif;
@@ -29,9 +33,9 @@ html[data-theme='dark'] {
   --bg: #1b1c1f;
   --bg-alt: #242529;
   --text: #f2f1ee;
-  --text-secondary: var(--heather-light);
+  --text-secondary: var(--grey-300);
   --border: #35363b;
-  --accent-current: var(--accent-light);
+  --accent-current: var(--grey-300);
 }
 
 * {
@@ -223,17 +227,16 @@ h1, h2, h3, h4 {
 }
 
 html[data-theme='dark'] .btn-primary {
-  background: var(--accent-light);
+  background: var(--grey-100);
   color: var(--charcoal);
 }
 
 .btn-primary:hover {
-  background: var(--accent-current);
-  color: var(--white);
+  background: var(--navy-light);
 }
 
 html[data-theme='dark'] .btn-primary:hover {
-  color: var(--charcoal);
+  background: var(--white);
 }
 
 .btn-ghost {
@@ -299,7 +302,7 @@ section:last-of-type {
 .about-facts {
   margin-top: 2rem;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
 }
 
@@ -382,9 +385,15 @@ section:last-of-type {
   letter-spacing: 0.04em;
   text-transform: uppercase;
   padding: 0.3rem 0.6rem;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  color: var(--text-secondary);
+  background: var(--grey-100);
+  border: 1px solid var(--grey-300);
+  color: var(--grey-700);
+}
+
+html[data-theme='dark'] .tag {
+  background: var(--grey-900);
+  border-color: var(--grey-700);
+  color: var(--grey-300);
 }
 
 .project-links {
@@ -597,6 +606,10 @@ footer .footer-links a:hover {
 
   .about-grid,
   .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-facts {
     grid-template-columns: 1fr;
   }
 
