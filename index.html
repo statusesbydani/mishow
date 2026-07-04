@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Portfolio</title>
+  <meta name="description" content="Personal site of Alex Rivera — projects, writing, and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV (same block copied across every page — edit in all files) ===== -->
+  <nav class="site-nav">
+    <div class="wrap">
+      <!-- EDIT: replace with your name/initials -->
+      <a href="index.html" class="nav-logo">Alex Rivera</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div style="display:flex; align-items:center; gap:0.75rem;">
+        <button class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+        <button class="nav-toggle-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="wrap">
+      <span class="label">01 / Welcome</span>
+      <!-- EDIT: your name + what you do -->
+      <h1>Hi, I'm Alex — I build <span>things worth using.</span></h1>
+      <p>
+        <!-- EDIT: 1-2 sentence tagline about you -->
+        Placeholder bio: a short, confident sentence about what you do,
+        who you do it for, and what makes your work distinct.
+      </p>
+      <div class="hero-actions">
+        <a href="projects.html" class="btn btn-primary">View Projects</a>
+        <a href="contact.html" class="btn btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">02 / About</span>
+        <h2>A little about me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo">
+          <!-- EDIT: replace with an <img src="assets/your-photo.jpg" alt="Your Name"> -->
+          Your photo here
+        </div>
+        <div class="about-body">
+          <!-- EDIT: replace with your real bio, 2-4 short paragraphs -->
+          <p>
+            Placeholder paragraph one: talk about your background, how you got
+            started, and what drives your work day to day.
+          </p>
+          <p>
+            Placeholder paragraph two: mention specific skills, tools, or
+            areas of focus that make you, you.
+          </p>
+          <p>
+            Placeholder paragraph three: something a little personal —
+            interests outside of work, values, or what you're currently exploring.
+          </p>
+          <div class="about-facts">
+            <div>
+              <span class="fact-label">Based in</span>
+              <div class="fact-value">Your City, Country</div>
+            </div>
+            <div>
+              <span class="fact-label">Focus</span>
+              <div class="fact-value">Your Field</div>
+            </div>
+            <div>
+              <span class="fact-label">Currently</span>
+              <div class="fact-value">What you're working on</div>
+            </div>
+            <div>
+              <span class="fact-label">Available for</span>
+              <div class="fact-value">Freelance / Full-time</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS PREVIEW ===== -->
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">03 / Selected Work</span>
+        <h2>A few things I've built</h2>
+      </div>
+      <div class="project-grid">
+        <div class="project-card">
+          <div class="project-thumb">Project image / screenshot</div>
+          <h3>Project One</h3>
+          <p>Short description of what this project does and the problem it solves.</p>
+          <div class="tag-row">
+            <span class="tag">Tag</span>
+            <span class="tag">Tag</span>
+          </div>
+          <div class="project-links">
+            <a href="#">Live site</a>
+            <a href="#">Code</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-thumb">Project image / screenshot</div>
+          <h3>Project Two</h3>
+          <p>Short description of what this project does and the problem it solves.</p>
+          <div class="tag-row">
+            <span class="tag">Tag</span>
+            <span class="tag">Tag</span>
+          </div>
+          <div class="project-links">
+            <a href="#">Live site</a>
+            <a href="#">Code</a>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top: 2.5rem;">
+        <a href="projects.html" class="btn btn-ghost">See all projects →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER (same block copied across every page) ===== -->
+  <footer>
+    <div class="wrap">
+      <span class="footer-copy">© 2026 Alex Rivera. Built with plain HTML, CSS &amp; JS.</span>
+      <div class="footer-links">
+        <!-- EDIT: replace with your real links -->
+        <a href="mailto:you@example.com">Email</a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+</body>
+</html>
