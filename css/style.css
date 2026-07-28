@@ -23,6 +23,12 @@
   --border: #dcdee2;
   --accent-current: var(--navy);
 
+  /* Subtle background color washes — kept low-opacity so they read as
+     ambient tone rather than competing with the navy/grey/white palette. */
+  --wash-1: rgba(16, 32, 63, 0.07);
+  --wash-2: rgba(58, 122, 122, 0.055);
+  --wash-3: rgba(131, 134, 141, 0.05);
+
   --font-head: 'Space Grotesk', 'Segoe UI', sans-serif;
   --font-body: 'Inter', 'Segoe UI', sans-serif;
 
@@ -36,6 +42,10 @@ html[data-theme='dark'] {
   --text-secondary: var(--grey-300);
   --border: #35363b;
   --accent-current: var(--grey-300);
+
+  --wash-1: rgba(70, 108, 189, 0.14);
+  --wash-2: rgba(70, 158, 158, 0.1);
+  --wash-3: rgba(196, 198, 203, 0.05);
 }
 
 * {
@@ -49,11 +59,17 @@ html {
 }
 
 body {
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(at 12% 12%, var(--wash-1) 0, transparent 55%),
+    radial-gradient(at 88% 8%, var(--wash-2) 0, transparent 50%),
+    radial-gradient(at 50% 100%, var(--wash-3) 0, transparent 60%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
   color: var(--text);
   font-family: var(--font-body);
   line-height: 1.6;
-  transition: background 0.25s ease, color 0.25s ease;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 a {
@@ -412,6 +428,53 @@ html[data-theme='dark'] .tag {
 }
 
 /* ============================================
+   DASHBOARDS
+   ============================================ */
+.dashboard-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--border);
+  background: var(--bg-alt);
+  overflow: hidden;
+}
+
+.dashboard-frame iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.dashboard-placeholder {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 2rem;
+}
+
+.dashboard-info {
+  margin-top: 2rem;
+}
+
+.dashboard-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.dashboard-info p {
+  color: var(--text-secondary);
+  max-width: 65ch;
+  margin-bottom: 1.25rem;
+}
+
+/* ============================================
    BLOG
    ============================================ */
 .post-list {
@@ -540,6 +603,23 @@ article.post-body h2 {
 
 .contact-note p {
   margin-bottom: 1.1rem;
+}
+
+.booking-box {
+  border: 1px solid var(--border);
+  background: var(--bg-alt);
+  padding: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.booking-box p {
+  color: var(--text-secondary);
+  max-width: 55ch;
+  margin: 0;
 }
 
 /* ============================================

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboards — Alex Rivera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="wrap">
+      <a href="index.html" class="nav-logo">Alex Rivera</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="dashboards.html" class="active">Dashboards</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div style="display:flex; align-items:center; gap:0.75rem;">
+        <button class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+        <button class="nav-toggle-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" style="padding-bottom: 3.5rem;">
+    <div class="wrap">
+      <span class="label">Dashboards</span>
+      <h1 style="font-size: clamp(2.4rem, 5vw, 3.8rem);">Data, visualized</h1>
+      <p>
+        A placeholder for a live Power BI dashboard. Replace the block below
+        with your own embed once you've published your report to the web.
+      </p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+
+      <!--
+        HOW TO ADD YOUR REAL DASHBOARD:
+        1. In Power BI Service (app.powerbi.com), open your report.
+        2. Go to File > Publish to web (public).
+        3. Confirm the public-sharing warning (this makes the report
+           viewable by anyone with the link, with no login required).
+        4. Copy the generated <iframe ...> code.
+        5. Take the "src" URL from that code and paste it into the
+           iframe below, then delete the placeholder div above it.
+      -->
+      <div class="dashboard-frame">
+        <div class="dashboard-placeholder">Your Power BI dashboard will appear here</div>
+        <!-- <iframe title="My Dashboard" src="PASTE_YOUR_PUBLISH_TO_WEB_URL_HERE" allowfullscreen></iframe> -->
+      </div>
+
+      <div class="dashboard-info">
+        <!-- EDIT: replace with your dashboard's real title and description -->
+        <h3>Dashboard Title</h3>
+        <p>
+          Placeholder description: what this dashboard shows, what data it's
+          built on, and what question or insight it helps answer.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Power BI</span>
+          <span class="tag">DAX</span>
+          <span class="tag">Power Query</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span class="footer-copy">© 2026 Alex Rivera. Built with plain HTML, CSS &amp; JS.</span>
+      <div class="footer-links">
+        <a href="mailto:you@example.com">Email</a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+</body>
+</html>
